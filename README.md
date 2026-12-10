@@ -10,4 +10,5 @@ Practice repository for the 261361 self-study session **DevOps, CI/CD and delive
 | `lab-files/deploy.yml` | Lab 3: copy it to `.github/workflows/deploy.yml` |
 | `site/index.html` | The page deployed to staging (GitHub Pages) |
 
+
 Follow the lab slides. Use this repo for practice only, not for your team project.
